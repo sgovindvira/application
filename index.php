@@ -7,7 +7,9 @@
     <h2>Apply for a Credit Card</h2>
 
     <form action="submit.php" method="POST">
-        First Name: <input type="text" name="first_name" required><br><br>
+        First Name (feature branchgit add .
+git commit -m "Changed first name label in feature branch"
+): <input type="text" name="first_name" required><br><br>
         Last Name: <input type="text" name="last_name" required><br><br>
         Email: <input type="email" name="email" required><br><br>
         Phone: <input type="text" name="phone" required><br><br>
